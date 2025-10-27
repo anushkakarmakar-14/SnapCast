@@ -1,0 +1,6 @@
+{
+  "databaseURL": "https://anushkakarmakar-14-s-workspace-r86ndu.eu-central-1.xata.sh/db/Anushka_snapcast",
+  "codegen": {
+    "output": "src/xata.ts"
+  }
+}
